@@ -1,0 +1,14 @@
+{
+  "name": "glens-bakehouse-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "clean": "rm -rf dist",
+    "lint": "node scripts/lint.mjs"
+  }
+}

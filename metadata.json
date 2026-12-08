@@ -1,0 +1,6 @@
+{
+  "name": "Glen's Bakehouse — Bannerghatta Road",
+  "description": "Artisanal bakery, cupcakes, cakes, wood-fired pizzas, pastas, and specialty coffee on Bannerghatta Road, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
